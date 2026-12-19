@@ -187,5 +187,5 @@ print("Predicted G3:", model.predict(student)[0].round(1))
 
 ## Author
 
-**YOUR NAME**, BTech student (Artificial Intelligence and Machine Learning)
-[GitHub](https://github.com/YOUR-USERNAME) | [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
+Sushant Terdal, BTech student (Artificial Intelligence and Machine Learning)
+[GitHub](https://github.com/Sushant-0812) | [LinkedIn](https://www.linkedin.com/in/sushant-terdal-6890b637a/)
